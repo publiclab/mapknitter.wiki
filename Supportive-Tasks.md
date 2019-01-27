@@ -14,7 +14,7 @@ This will help newcomers get started in a codebase they may not be familiar with
 
 **Task type**: Coding
 
-**Links**:
+**Links**: https://github.com/publiclab/mapknitter/issues/309
 ****
 
 
@@ -31,7 +31,7 @@ This will help newcomers get started in a codebase they may not be familiar with
 
 **Task type**: Documentation
 
-**Links**: 
+**Links**: https://github.com/publiclab/mapknitter/issues/310
 ****
 
 
@@ -48,7 +48,7 @@ This will help newcomers get started in a codebase they may not be familiar with
 
 **Task type**: Documentation/Training
 
-**Links**: 
+**Links**: https://github.com/publiclab/mapknitter/issues/311
 
 ****
 
@@ -80,5 +80,5 @@ This will help users to use bug free code. This will increase the overall experi
 
 Task type: Coding/Outreachy
 
-**Links**: 
+**Links**: https://github.com/publiclab/mapknitter/issues/312
 ***
